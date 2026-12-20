@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeonfoundU | Minecraft Developer</title>
+  <meta name="description" content="Leon, Minecraft developer. Paper plugins, economy systems with Vault and Discord bots. Also TypeScript and C#, learning C++.">
+  <meta name="theme-color" content="#0b0810">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LeonfoundU | Minecraft Developer">
+  <meta property="og:description" content="Paper plugins, economy systems, Discord bots. Have a cool project? Write me on Discord.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.028C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.1 14.1 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.1.246.198.373.292a.077.077 0 0 1-.007.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029zM8.02 15.331c-1.183 0-2.157-1.086-2.157-2.42 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.095 2.157 2.419 0 1.333-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.086-2.157-2.42 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.095 2.157 2.419 0 1.333-.946 2.419-2.157 2.419z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+  </svg>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="sky-shade" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div data-enter>
+          <h1>Leon<span>foundU</span></h1>
+          <p class="tagline">Minecraft developer · Java · TypeScript · C# · learning C++</p>
+          <nav aria-label="Sections">
+            <ul class="menu">
+              <li><a class="is-active" href="#about"><span class="n">01</span><span class="t">About me</span><span class="arr" aria-hidden="true">▶</span></a></li>
+              <li><a href="#plugins"><span class="n">02</span><span class="t">Plugins</span><span class="arr" aria-hidden="true">▶</span></a></li>
+              <li><a href="#projects"><span class="n">03</span><span class="t">Projects</span><span class="arr" aria-hidden="true">▶</span></a></li>
+              <li><a href="#stack"><span class="n">04</span><span class="t">Tech stack</span><span class="arr" aria-hidden="true">▶</span></a></li>
+              <li><a href="#contact"><span class="n">05</span><span class="t">Contact</span><span class="arr" aria-hidden="true">▶</span></a></li>
+            </ul>
+          </nav>
+          <a class="scroll-hint" href="#about">[ scroll to explore <span aria-hidden="true">▼</span> ]</a>
+        </div>
+
+        <div class="side">
+          <div class="skin-stage" id="skin-stage">
+            <canvas id="skin" aria-label="3D view of my Minecraft skin, drag to rotate" role="img"></canvas>
+          </div>
+          <div class="emotes" role="group" aria-label="Skin animation">
+            <button class="emote" type="button" data-anim="idle" aria-pressed="true">Idle</button>
+            <button class="emote" type="button" data-anim="wave" aria-pressed="false">Wave</button>
+            <button class="emote" type="button" data-anim="walk" aria-pressed="false">Walk</button>
+            <button class="emote" type="button" data-anim="run" aria-pressed="false">Run</button>
+            <button class="emote" type="button" data-anim="sneak" aria-pressed="false">Sneak</button>
+            <button class="emote" type="button" data-anim="fly" aria-pressed="false">Fly</button>
+          </div>
+
+          <div class="dc" id="presence" aria-label="My Discord status">
+            <div class="dc-head">
+              <div class="dc-avatar-wrap">
+                <div class="dc-avatar" id="dc-avatar" aria-hidden="true">L</div>
+                <span class="dc-dot" id="dc-dot" data-status="offline" aria-hidden="true"></span>
+              </div>
+              <div class="dc-who">
+                <div class="dc-name" id="dc-name">Leon</div>
+                <div class="dc-user"><span>you_dontlistenanyways</span> <span id="dc-status"></span></div>
+              </div>
+              <a class="dc-msg" href="#contact" data-discord-link aria-label="Message me on Discord"><svg aria-hidden="true"><use href="#i-discord"/></svg></a>
+            </div>
+            <div class="dc-body" id="dc-body">
+              <div class="dc-custom" id="dc-custom" hidden></div>
+              <div id="dc-activity"><p class="dc-idle">// building plugins, probably</p></div>
+              <div class="dc-consent" id="dc-consent" hidden>
+                Show my live Discord status? This loads data from the Lanyard API and pictures from Discord and sends your IP address to them. <a href="datenschutz.html#discord">Privacy</a>
+                <button type="button" id="dc-consent-btn">Show live status</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <div>
+          <p class="label">// <b>01</b> About me</p>
+          <h2>Hey, I'm Leon.</h2>
+          <p>I'm a Minecraft developer from Germany. I write <strong>Paper plugins</strong>, whole <strong>economy systems</strong> with Vault, Discord bots and the small tools around them, in Java, Python and JavaScript.</p>
+          <p>Minecraft plugins are my main focus. Besides that I also work with <strong>TypeScript</strong> and <strong>C#</strong>, and I'm currently learning <strong>C++</strong>.</p>
+          <p>I care about plugins that don't lag: async database work, UUIDs, prepared statements, every message editable and everything tested before anyone plays it.</p>
+          <ul class="stats">
+            <li><strong>17</strong>plugins for one SMP</li>
+            <li><strong>5</strong>languages, C++ in progress</li>
+            <li><strong>26.3</strong>Paper, Java 25</li>
+          </ul>
+        </div>
+        <div class="panel mc-window" role="img" aria-label="Demo of in-game chat with commands from my plugins">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>localhost:25565</span><span class="right c-g">● 4ms</span></div>
+          <div class="mc-chat" id="mc-chat" aria-hidden="true"></div>
+          <div class="mc-input" aria-hidden="true"><span id="mc-typed"></span><span class="caret"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="plugins">
+      <div class="wrap">
+        <p class="label">// <b>02</b> Plugins</p>
+        <div class="section-head"><h2>Plugins</h2></div>
+        <article class="panel suite">
+          <div class="suite-top">
+            <span class="icon c-g" aria-hidden="true">$</span>
+            <div>
+              <h3>Economy SMP plugin suite</h3>
+              <div class="meta">HasteSMP · 17 plugins · Paper 26.3</div>
+            </div>
+          </div>
+          <p class="mono-text">Every gameplay system of an economy SMP, written by me from scratch. One look, one data model, all connected through Vault and PlaceholderAPI.</p>
+          <ul class="plugins">
+            <li><span class="sym c-g" aria-hidden="true">$</span><b>Economy</b><span>money + points, own Vault provider, /pay, /baltop</span></li>
+            <li><span class="sym c-o" aria-hidden="true">⛁</span><b>Shop &amp; auction house</b><span>276 items, /sell for every item, prices from recipes</span></li>
+            <li><span class="sym c-l" aria-hidden="true">✦</span><b>Order market</b><span>escrow, paid per delivery, refund on expiry</span></li>
+            <li><span class="sym c-y" aria-hidden="true">✹</span><b>Loot spawners</b><span>stackable, unlimited storage, sell-all</span></li>
+            <li><span class="sym c-a" aria-hidden="true">⌛</span><b>Crates &amp; keyall</b><span>pick-a-reward, virtual keys, hourly keyall</span></li>
+            <li><span class="sym c-r" aria-hidden="true">⚔</span><b>Combat &amp; bounties</b><span>combat tag, combat-log kill, bounty payouts</span></li>
+            <li><span class="sym c-p" aria-hidden="true">⌂</span><b>Homes &amp; TPA</b><span>20-bed GUI, rank limits, 5 s warmup</span></li>
+            <li><span class="sym c-w" aria-hidden="true">⛏</span><b>Core &amp; moderation</b><span>stats, leaderboards, punishments, vanish</span></li>
+          </ul>
+          <ul class="tags"><li>Java</li><li>Paper</li><li>Vault</li><li>PlaceholderAPI</li><li>LuckPerms</li><li>SQLite</li><li>JUnit</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <p class="label">// <b>03</b> Projects</p>
+        <div class="section-head"><h2>Projects</h2></div>
+        <ol class="timeline">
+          <li>
+            <article class="panel entry">
+              <span class="icon c-l" aria-hidden="true">⌂</span>
+              <div>
+                <h3>DonutSMP-style systems</h3>
+                <div class="meta">Plugin systems</div>
+                <p class="mono-text">Homes, TPA, order market, auction house and sell systems with the mechanics players know, in a server's own look.</p>
+                <ul class="tags"><li>Java</li><li>Paper</li><li>Vault</li></ul>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="panel entry">
+              <span class="icon c-r" aria-hidden="true">⚔</span>
+              <div>
+                <h3>Bounty system</h3>
+                <div class="meta">Standalone plugin</div>
+                <p class="mono-text">Paged head GUI, bounties that stack, offline targets, payout to the killer. Later merged into a bigger combat plugin.</p>
+                <ul class="tags"><li>Java</li><li>SQLite</li><li>Vault</li></ul>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="panel entry">
+              <span class="icon" style="color:#7984f5" aria-hidden="true"><svg width="22" height="22"><use href="#i-discord"/></svg></span>
+              <div>
+                <h3>Ticket &amp; rank bot</h3>
+                <div class="meta">Discord bot</div>
+                <p class="mono-text">Ticket panel with dropdowns and modals, Minecraft names checked against Mojang, transcripts, one command that builds all server roles.</p>
+                <ul class="tags"><li>Node.js</li><li>discord.js</li></ul>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="panel entry">
+              <span class="icon c-a" aria-hidden="true">◉</span>
+              <div>
+                <h3>Cinema camera</h3>
+                <div class="meta">Dev tool</div>
+                <p class="mono-text">Smooth spline and orbit camera shots inside the game, defined in config. Built to film a server trailer.</p>
+                <ul class="tags"><li>Java</li><li>Paper</li><li>Display entities</li></ul>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="panel entry">
+              <span class="icon c-y" aria-hidden="true">▶</span>
+              <div>
+                <h3>Trailer pipeline</h3>
+                <div class="meta">Automation</div>
+                <p class="mono-text">Python scripts that start the camera shots over RCON, record each one and cut them into 16:9 and 9:16 videos.</p>
+                <ul class="tags"><li>Python</li><li>ffmpeg</li><li>RCON</li></ul>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="wrap">
+        <p class="label">// <b>04</b> Tech stack</p>
+        <div class="section-head"><h2>Tech Stack</h2></div>
+        <div class="stack-group">
+          <h3>Languages</h3>
+          <ul class="chips"><li>Java</li><li>TypeScript</li><li>C#</li><li>Python</li><li>JavaScript</li><li class="is-learning" title="Currently learning">C++ <small>learning</small></li><li>SQL</li><li>HTML</li><li>CSS</li></ul>
+        </div>
+        <div class="stack-group">
+          <h3>Minecraft</h3>
+          <ul class="chips"><li>Paper</li><li>Spigot</li><li>Adventure</li><li>MiniMessage</li><li>Brigadier</li><li>Vault</li><li>PlaceholderAPI</li><li>LuckPerms</li></ul>
+        </div>
+        <div class="stack-group">
+          <h3>Tools &amp; data</h3>
+          <ul class="chips"><li>IntelliJ</li><li>Maven</li><li>Gradle</li><li>JUnit</li><li>Git</li><li>SQLite</li><li>MySQL</li><li>Node.js</li><li>discord.js</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="label">// <b>05</b> Contact</p>
+        <h2>Let's build something.</h2>
+        <p>I'm not selling anything here. I like building things and helping with projects I think are cool. Stuck on a bug, got a plugin idea or need help with your setup? Write me.</p>
+        <div class="contact-actions">
+          <a class="btn btn-discord" href="#contact" data-discord-link><svg aria-hidden="true"><use href="#i-discord"/></svg>Message me on Discord</a>
+          <a class="btn btn-github" href="https://github.com/LeonBoss15" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          <button class="btn btn-ghost" type="button" id="copy-handle">Copy username</button>
+        </div>
+        <p class="handle">Discord: <code>you_dontlistenanyways</code> · GitHub: <a href="https://github.com/LeonBoss15" target="_blank" rel="noopener noreferrer"><code>LeonBoss15</code></a></p>
+      </div>
+    </section>
+  </main>
+
+  <a class="fab" href="#contact" data-discord-link aria-label="Message me on Discord"><svg aria-hidden="true"><use href="#i-discord"/></svg></a>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> LeonfoundU · not affiliated with Mojang or Microsoft</span>
+      <nav aria-label="Footer"><a href="#top">Top</a><a href="https://github.com/LeonBoss15" target="_blank" rel="noopener noreferrer">GitHub</a><a href="datenschutz.html">Datenschutz</a></nav>
+    </div>
+  </footer>
+
+  <script src="assets/skinview3d.bundle.js" defer></script>
+  <script src="js/sky.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
